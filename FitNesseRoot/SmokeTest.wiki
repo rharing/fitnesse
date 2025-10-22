@@ -1,0 +1,12 @@
+And now for something completely different
+number one the larix , ehr no no no
+a number of smoketests
+
+json evaluations
+|url |jsonEval|
+|https://api.nba.nbds.bii.dryrun.link/v2/import-files|crs_multimediaobject.harvest_date=today()|
+
+
+textual evaluations
+|url|value|
+|https://api.nba.nbds.bii.dryrun.link/v2/specimen/count|gte:11278413|
